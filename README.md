@@ -16,7 +16,6 @@ Antes de começar, é necessário ter o Node.js e o npm (ou yarn) instalados na 
 
 1.Clone este repositório para o seu computador:
    git clone https://github.com/Danvitorh/desafio-cypress-QA
-   cd seu-repositorio
 
 2.Instale as dependências do projeto:
 
